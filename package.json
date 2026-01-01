@@ -12,7 +12,7 @@
   },
   "dependencies": {
     "@remix-run/react": "^1.2.2",
-    "@remix-run/serve": "^1.2.2",
+    "@remix-run/serve": "^1.19.3",
     "@types/styletron-engine-atomic": "^1.1.1",
     "@types/styletron-react": "^5.0.3",
     "@types/styletron-standard": "^2.0.2",
